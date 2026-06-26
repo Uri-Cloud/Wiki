@@ -101,6 +101,9 @@ dev-quartz() {
     npx quartz build --serve
 }
 
+sync-quartz() {
+    npx quartz sync --no-pull
+}
 
 if [[ "$1" == *","* ]]; then
     # Split comma-separated commands
